@@ -1,0 +1,26 @@
+{
+  "dim_0": {
+    "total_features": 768,
+    "finite_features": 767,
+    "infinite_features": 1,
+    "max_lifetime": 19.941749572753906,
+    "mean_lifetime": 1.5545831774173224,
+    "total_persistence": 1192.3652970790863
+  },
+  "dim_1": {
+    "total_features": 729,
+    "finite_features": 729,
+    "infinite_features": 0,
+    "max_lifetime": 0.3172718286514282,
+    "mean_lifetime": 0.06835457343296422,
+    "total_persistence": 49.83048403263092
+  },
+  "dim_2": {
+    "total_features": 379,
+    "finite_features": 379,
+    "infinite_features": 0,
+    "max_lifetime": 0.25069570541381836,
+    "mean_lifetime": 0.03261622118132095,
+    "total_persistence": 12.361547827720642
+  }
+}
